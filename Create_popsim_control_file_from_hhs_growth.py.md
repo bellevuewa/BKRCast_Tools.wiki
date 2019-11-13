@@ -139,6 +139,8 @@ total_persons | Total persons in the horizon year |
 
 
 ## hhs_output_file format
+This file will be an input file to `parcelization.py`.
+
 
 Column  | Description | Values
 --------|-------------|-------
@@ -149,6 +151,7 @@ GEOID10 | Census blockgroup ID |
 BKRCastTAZ | BKRCast TAZ where a parcel is located | 
 
 ## dwellingunits_outputs_file
+This file will be an input file to `parcelization.py`.
 
 Column  | Description | Values
 --------|-------------|-------
