@@ -13,3 +13,16 @@ This file is generated from [`Create_popsim_control_file_from_hhs_growth.py`](ht
 
 ## parcels_for_allocation_filename
 This file is generated from [`Create_popsim_control_file_from_hhs_growth.py`](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py). Its format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py#hhs_output_file-format).  
+
+# Output Files
+## updated_hhs_file_name 
+This file is an updated synthesized household file with allocated parcel information. Its format can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).   
+
+## updated_persons_file_name
+This file is a synthesized person file with updated attributes to meet file specification. Its format can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).  
+
+## h5_file_name
+This file is the assembled synthetic population in h5 format. The format can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Inputs#synthetic-population-hh_and_personsh5).  
+
+
+
