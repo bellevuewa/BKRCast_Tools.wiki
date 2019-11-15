@@ -23,3 +23,4 @@ This is the parcel based land use for Bellevue. Format can be found [here](https
 
 # Output Files
 ## Output_Parcel_File_Name
+This is the updated parcel based land use for King County. Bellevue part has been replaced with Bellevue's own data.  Format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/replace_kingcounty_sqft_with_local_estimate.py#original_parcel_file_name).
