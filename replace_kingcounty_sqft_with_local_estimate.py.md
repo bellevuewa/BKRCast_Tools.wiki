@@ -19,7 +19,7 @@ JURISDICTION | Jurisdiction where the parcel is located |
 The file format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py#lookup_file-format).
 
 ## Subset_Parcels_File_Name
-This is the parcel based land use for Bellevue. Format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/_new#original_parcel_file_name).   
+This is the parcel based land use for Bellevue. Format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/replace_kingcounty_sqft_with_local_estimate.py#original_parcel_file_name).   
 
 # Output Files
 ## Output_Parcel_File_Name
