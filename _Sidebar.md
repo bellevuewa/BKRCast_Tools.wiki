@@ -1,6 +1,8 @@
 # Contents
 
 - Synthetic Population  
+  - [[filter_seed_hhs_persons_by_puma.py]]
+  - [[future_synthetic_pop_aggregate_by_blockgroup.py]]
   - [[Create_popsim_control_file_from_hhs_growth.py]] 
   - [[parcelization.py]]
   - [[merge_two_synthetic_populations.py]]
