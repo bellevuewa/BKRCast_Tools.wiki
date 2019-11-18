@@ -17,9 +17,10 @@ PSRC_ID |Parcel ID    |
 SFUnits | Number of single family units | 
 MFUnits | Number of multi-family units  | 
 
-#Output Files
+# Output Files
 ## future_control_file
 This file provides number of hhs, and peoples who are living in this census blockgroup. 
+
 Column  | Description | Values
 --------|-------------|-------
 unmamed | Not used    |
@@ -29,6 +30,7 @@ total_hhs     | Total number of households in this parcel
 
 ## parcels_for_allocation_filename
 This file provides number of hhs and persons who are living in this parcel.  
+
 Column  | Description | Values
 --------|-------------|-------
 unmamed | Not used    |
