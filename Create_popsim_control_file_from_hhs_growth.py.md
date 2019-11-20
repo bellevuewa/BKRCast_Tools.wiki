@@ -72,7 +72,7 @@ Y | Y coordinate of the centroid |
 PSRC_ID | Parcel ID (PSRC ID) | 
 
 ## popsim_base_control_file 
-This is the Population control file for base year. The format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py#popsim_control_output_file-format)
+This is the Population control file for base year. The format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py#popsim_control_output_file-format).
 
 # Output Files
 ## popsim_control_output_file format
