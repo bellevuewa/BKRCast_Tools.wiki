@@ -23,7 +23,7 @@ updated_hhs   |`hh_summary_by_taz.csv` |[`hh_and_person_summary.py`](https://git
  
 
 ## external_file format
-This is the external file used in a base year model.  Click [here](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#externalscsv) for file format.  
+This is the external file used in a base year model. It includes production and attraction for external-external trips.  Click [here](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#externalscsv) for file format.  
 
 ## landuse_file format
 The first 100 columns are all placeholders (all zeros). Description of column 101 ~ 125 can be found [here](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#tazdatain).  
@@ -56,6 +56,13 @@ HH_P     | Total hhs in a TAZ |
 
 
 # Output Files
+
+Input Files | Filename | To     | Notes
+------------|----------|--------|----------
+external_output_file |inputs\supplemental\generation\externals.csv| `generation.py` | default_name = `externals.csv`
+updated_landuse_file |inputs\supplemental\generation\landuse\tazdata.in | `generation.py`| default_name = `tazdata.in`
+
+
 ## external_output_file
 This is the updated externals.csv that will be used in supplemental module. Click [here](https://github.com/bellevuewa/BKRCast/wiki/Auxiliary-Models#externalscsv) for file format.  
 
