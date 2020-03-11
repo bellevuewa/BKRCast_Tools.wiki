@@ -23,3 +23,19 @@ File Name    | Description |
 -------------|-------------|
 [emme_attr.in](https://github.com/bellevuewa/BKRCast/wiki/File-Formats#emme_attrin) | an EMME transaction file that is used as an input file to the bike model
 emme_attr.csv| same file as emme_attr.in but is friendly with ArcMap.
+link_component | points split from links
+link_component_full | points with all associated link attributes
+link_component_elevation | point with elevation
+ij_df.csv | directional links
+ji_df.csv | directional links 
+
+format
+
+Attribute | Description
+----------|------------
+ID | link ID
+LENGTH | link length
+MODES | link modes
+INODE | link i-node
+JNODE | link j-node
+[`F_biketype`](https://github.com/bellevuewa/BKRCast/wiki/Non-motorized-Model#biketype) | bike facility type
