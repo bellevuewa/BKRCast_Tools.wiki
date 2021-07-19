@@ -11,6 +11,17 @@ Its format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/
 ## new_local_estimated_file_name
 This file is generated from [`Create_popsim_control_file_from_hhs_growth.py`](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py). Its format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py#dwellingunits_outputs_file).  
 
+## new_local_estimated_file_name
+This file is an output file from [`generate_COB_local_hhs_estimate.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/generate_COB_local_hhs_estimate.py). 
+
+## block_group_list_for_local_estimate_name
+This file tells the program in within the City's limit, which census block groups we want to use local estimates. This file only includes block groups that are within the City of Bellevue limit. 
+
+Attribute | Description | Value
+----------|-------------|-------
+GEOID10   | census block group ID | 
+User_Local | Do you want to use local estimate for this blockgroup? | Y or N
+
 ## parcels_for_allocation_filename
 This file is generated from [`Create_popsim_control_file_from_hhs_growth.py`](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py). Its format can be found [here](https://github.com/bellevuewa/BKRCast_Tools/wiki/Create_popsim_control_file_from_hhs_growth.py#hhs_output_file-format).  
 
