@@ -16,7 +16,7 @@ This file includes houseing units estimate by parcel. It can be all King County 
 
 
 ## ofm_hhs_estimate_file 
-If it is for a base year, this file includes OFM estimate of number of households and people by blockgroup, and can be downloaded from OFM website. If it is for a future year, we can create this file by interpolating from base year and a future year PSRC synthetic population.  
+If it is for a base year, this file includes OFM estimate of number of households and people by blockgroup, and can be downloaded directly from OFM website. If it is for a future year, we can create this file by interpolating from base year and a future year PSRC synthetic population.  [`interpolate_hhs_and_persons_by_GEOID_btw_two_horizon_years.py`](https://github.com/bellevuewa/BKRCast_Tools/blob/master/SyntheticPopulation/interpolate_hhs_and_persons_by_GEOID_btw_two_horizon_years.py) will do the work for you.
 
 Attribute   | Description  | Value
 ------------|--------------|--------
