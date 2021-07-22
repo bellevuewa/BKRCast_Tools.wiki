@@ -1,4 +1,25 @@
-This script assigns every synthesized household to a parcel.
+This script assigns synthesized households to parcels. Two algorithms are available for allocating households to parcels. If no housing units estimate from local jurisdiction, use `assign_hhs_to_parcels_by_blkgrp()`, otherwise use `assign_hhs_parcels_by_local_estimate()`.
+
+## Algorithm 1: `assign_hhs_to_parcels_by_blkgrp()`  
+If households by blockgroup (from populationsim) are derived from source other than local estimate, `assign_hhs_to_parcels_by_blkgrp()` is the appropriate algorithm to use. The source are:  
+            * OFM SAEP program  
+            * PSRC's synthetic population hhs_and_persons.h5  
+
+In general, households are assigned to parcels in proportion to 2014 housing units.  
+Household allocation method (by priority):  
+        1. one household goes to each single family parcel.  
+        2. the remainning households go to multiple family parcel following the proportion given in parcel data.  
+        3. the remaining hhs go to mixed use parcels and vacant parcels.  
+        4. Make SF parcels to MF   
+        5. evenly assign remaining to all parcels.  
+
+## Algorithm 2: `assign_hhs_parcels_by_local_estimate()`
+If housing units are eastimated by a local jurisdiction, this is the algorithm to use. Local estimate knows exactly where the SF Units and MF units are located and how many. Therefore the algorithm will match the number of units and locations to the maximum extent.  
+
+The priority is observed below:           
+            1. Fill all SF Units with single families (from synthetic households). If necesssary, use multi-families to fill SFUnits.  
+            2. Fill MFunits with multi-families (from synthetic households).  
+ 
 
 # Input Files
 ## synthetic_households_file_name
